@@ -1,6 +1,6 @@
 # Free DIY & Engineering Calculator Widgets (Zero-Ad Iframe Embeds)
 
-A curated collection of free, lightweight, zero-ad, no-tracking HTML iframe widgets for woodworking, 12V/24V DC electrical systems, HVAC sizing, and appliance fault diagnostics.
+A curated collection of free, lightweight, zero-ad, no-tracking HTML iframe widgets for woodworking, 12V/24V DC electrical systems, HVAC sizing, well pump & water treatment sizing, and appliance fault diagnostics.
 
 All widgets support **Light & Dark themes**, **US Imperial & Metric dual units**, and require **zero API keys or signups**.
 
@@ -13,6 +13,7 @@ All widgets support **Light & Dark themes**, **US Imperial & Metric dual units**
 | **HVAC Mini-Split BTU & Duct CFM** | [BTU & CFM](https://btuandcfm.com/) | `https://btuandcfm.com/embed/widget/` |
 | **Mini-Split Error Code Lookup** | [MiniSplitFaults](https://minisplitfaults.com/) | `https://minisplitfaults.com/embed/` |
 | **Tankless Water Heater Error Codes** | [TanklessFaults](https://tanklessfaults.com/) | `https://tanklessfaults.com/embed/widget/` |
+| **Well Pump & Water Softener Engineering** | [Well & Valve](https://wellandvalve.com/) | `https://wellandvalve.com/embed/widget/` |
 
 ## Quick Start (1-Line HTML Embed)
 
@@ -45,6 +46,12 @@ Full brand & symptom index: https://minisplitfaults.com/symptoms/
     <iframe src="https://tanklessfaults.com/embed/widget/" title="Tankless Water Heater Error Code Lookup" width="100%" height="520" style="border:0;border-radius:12px;" loading="lazy"></iframe>
 
 Full diagnostic index: https://tanklessfaults.com/
+
+### 6. Well Pump & Water Softener Calculator
+
+    <iframe src="https://wellandvalve.com/embed/widget/" title="Well Pump & Water Softener Calculator" width="100%" height="540" style="border:0;border-radius:12px;" loading="lazy"></iframe>
+
+Standalone tools: https://wellandvalve.com/tools/softener-sizing-calculator/ | https://wellandvalve.com/tools/well-shock-chlorination-calculator/ | https://wellandvalve.com/tools/pressure-tank-calculator/
 
 ## License
 Free to embed on personal blogs, YouTube companion pages, contractor websites, and educational guides with standard attribution intact.
